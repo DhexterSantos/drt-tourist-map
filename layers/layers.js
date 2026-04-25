@@ -1,19 +1,7 @@
 var wms_layers = [];
 
 
-        var lyr_GoogleSatellite_0 = new ol.layer.Tile({
-            'title': 'Google Satellite',
-            'type':'base',
-            'opacity': 1.000000,
-            
-            
-            source: new ol.source.XYZ({
-            attributions: '&nbsp;&middot; <a href="https://www.google.at/permissions/geoguidelines/attr-guide.html">Map data ©2015 Google</a>',
-                url: 'https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}'
-            })
-        });
-
-        var lyr_OSMStandard_1 = new ol.layer.Tile({
+        var lyr_OSMStandard_0 = new ol.layer.Tile({
             'title': 'OSM Standard',
             'type':'base',
             'opacity': 1.000000,
@@ -22,6 +10,18 @@ var wms_layers = [];
             source: new ol.source.XYZ({
             attributions: '&nbsp;&middot; <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors, CC-BY-SA</a>',
                 url: 'http://tile.openstreetmap.org/{z}/{x}/{y}.png'
+            })
+        });
+
+        var lyr_GoogleSatellite_1 = new ol.layer.Tile({
+            'title': 'Google Satellite',
+            'type':'base',
+            'opacity': 1.000000,
+            
+            
+            source: new ol.source.XYZ({
+            attributions: '&nbsp;&middot; <a href="https://www.google.at/permissions/geoguidelines/attr-guide.html">Map data ©2015 Google</a>',
+                url: 'https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}'
             })
         });
 var format_MUNICIPALBOUNDARY_2 = new ol.format.GeoJSON();
@@ -205,8 +205,8 @@ var lyr_NATURALATTRACTION_13 = new ol.layer.Vector({
                 title: '<img src="styles/legend/NATURALATTRACTION_13.png" /> NATURAL ATTRACTION'
             });
 
-lyr_GoogleSatellite_0.setVisible(true);lyr_OSMStandard_1.setVisible(true);lyr_MUNICIPALBOUNDARY_2.setVisible(true);lyr_BARANGAYBOUNDARY_3.setVisible(true);lyr_FIRESTATION_4.setVisible(true);lyr_POLICESTATION_5.setVisible(true);lyr_EvacuationCenter_6.setVisible(true);lyr_RURALHEALTHUNIT_7.setVisible(true);lyr_MUNICIPALHALL_8.setVisible(true);lyr_CHURCH_9.setVisible(true);lyr_CAFE_10.setVisible(true);lyr_RESORT_11.setVisible(true);lyr_RECREATIONAL_12.setVisible(true);lyr_NATURALATTRACTION_13.setVisible(true);
-var layersList = [lyr_GoogleSatellite_0,lyr_OSMStandard_1,lyr_MUNICIPALBOUNDARY_2,lyr_BARANGAYBOUNDARY_3,lyr_FIRESTATION_4,lyr_POLICESTATION_5,lyr_EvacuationCenter_6,lyr_RURALHEALTHUNIT_7,lyr_MUNICIPALHALL_8,lyr_CHURCH_9,lyr_CAFE_10,lyr_RESORT_11,lyr_RECREATIONAL_12,lyr_NATURALATTRACTION_13];
+lyr_OSMStandard_0.setVisible(true);lyr_GoogleSatellite_1.setVisible(true);lyr_MUNICIPALBOUNDARY_2.setVisible(true);lyr_BARANGAYBOUNDARY_3.setVisible(true);lyr_FIRESTATION_4.setVisible(true);lyr_POLICESTATION_5.setVisible(true);lyr_EvacuationCenter_6.setVisible(true);lyr_RURALHEALTHUNIT_7.setVisible(true);lyr_MUNICIPALHALL_8.setVisible(true);lyr_CHURCH_9.setVisible(true);lyr_CAFE_10.setVisible(true);lyr_RESORT_11.setVisible(true);lyr_RECREATIONAL_12.setVisible(true);lyr_NATURALATTRACTION_13.setVisible(true);
+var layersList = [lyr_OSMStandard_0,lyr_GoogleSatellite_1,lyr_MUNICIPALBOUNDARY_2,lyr_BARANGAYBOUNDARY_3,lyr_FIRESTATION_4,lyr_POLICESTATION_5,lyr_EvacuationCenter_6,lyr_RURALHEALTHUNIT_7,lyr_MUNICIPALHALL_8,lyr_CHURCH_9,lyr_CAFE_10,lyr_RESORT_11,lyr_RECREATIONAL_12,lyr_NATURALATTRACTION_13];
 lyr_MUNICIPALBOUNDARY_2.set('fieldAliases', {'id': 'id', });
 lyr_BARANGAYBOUNDARY_3.set('fieldAliases', {'id': 'id', });
 lyr_FIRESTATION_4.set('fieldAliases', {'PHOTO_PATH': 'PHOTO_PATH', 'FIRE STATI': 'FIRE STATI', 'LATITUDE': 'LATITUDE', 'LONGITUDE': 'LONGITUDE', 'CONTACTS': 'CONTACTS', });
@@ -242,7 +242,7 @@ lyr_CHURCH_9.set('fieldLabels', {'PHOTO_PATH': 'no label', 'CHURCHES': 'inline l
 lyr_CAFE_10.set('fieldLabels', {'PHOTO_PATH': 'no label', 'CAFE/RESTA': 'no label', 'LATITUDE': 'hidden field', 'LONGITUDE': 'hidden field', 'TYPE': 'inline label - visible with data', 'LOCATION': 'inline label - visible with data', 'ROAD ACCES': 'inline label - visible with data', 'AMENITIES': 'inline label - visible with data', 'CAPACITY': 'inline label - visible with data', 'CONTACTS_': 'inline label - visible with data', 'field_11': 'hidden field', 'field_12': 'hidden field', 'field_13': 'hidden field', });
 lyr_RESORT_11.set('fieldLabels', {'PHOTO_PATH': 'no label', 'RESORTS': 'no label', 'LATITUDE': 'hidden field', 'LONGITUDE': 'hidden field', 'TYPE': 'inline label - visible with data', 'LOCATION': 'inline label - always visible', 'ROAD ACCES': 'inline label - visible with data', 'AMENITIES': 'inline label - visible with data', 'CAPACITY': 'inline label - visible with data', 'CONTACTS_': 'inline label - visible with data', 'field_11': 'hidden field', 'field_12': 'hidden field', 'field_13': 'hidden field', 'field_14': 'hidden field', 'field_15': 'hidden field', 'field_16': 'hidden field', 'field_17': 'hidden field', 'field_18': 'hidden field', 'field_19': 'hidden field', 'field_20': 'hidden field', 'field_21': 'hidden field', 'field_22': 'hidden field', 'field_23': 'hidden field', 'field_24': 'hidden field', 'field_25': 'hidden field', });
 lyr_RECREATIONAL_12.set('fieldLabels', {'PHOTO_PATH': 'no label', 'RECREATION': 'no label', 'LATITUDE': 'hidden field', 'LONGITUDE': 'hidden field', 'TYPE': 'inline label - visible with data', 'LOCATION': 'inline label - visible with data', 'ROAD ACCES': 'inline label - visible with data', 'AMENITIES': 'inline label - visible with data', 'CAPACITY': 'inline label - visible with data', 'CONTACTS_': 'inline label - visible with data', 'field_11': 'hidden field', 'field_12': 'hidden field', 'field_13': 'hidden field', 'field_14': 'hidden field', });
-lyr_NATURALATTRACTION_13.set('fieldLabels', {'PHOTO_PATH': 'no label', 'NATURAL AT': 'no label', 'LATITUDE': 'hidden field', 'LONGITUDE': 'hidden field', 'TYPE': 'inline label - visible with data', 'LOCATION': 'inline label - visible with data', 'ROAD ACCES': 'inline label - visible with data', 'AMENITIES': 'inline label - visible with data', 'CAPACITY': 'inline label - visible with data', 'CONTACTS_': 'inline label - visible with data', 'field_11': 'hidden field', 'field_12': 'hidden field', 'field_13': 'hidden field', 'field_14': 'hidden field', 'field_15': 'hidden field', 'field_16': 'hidden field', 'field_17': 'hidden field', 'field_18': 'hidden field', 'field_19': 'hidden field', 'field_20': 'hidden field', 'field_21': 'hidden field', 'field_22': 'hidden field', 'field_23': 'hidden field', });
+lyr_NATURALATTRACTION_13.set('fieldLabels', {'PHOTO_PATH': 'no label', 'NATURAL AT': 'no label', 'LATITUDE': 'hidden field', 'LONGITUDE': 'hidden field', 'TYPE': 'inline label - visible with data', 'LOCATION': 'inline label - visible with data', 'ROAD ACCES': 'inline label - visible with data', 'AMENITIES': 'inline label - visible with data', 'CAPACITY': 'inline label - visible with data', 'CONTACTS_': 'inline label - visible with data', 'field_11': 'hidden field', 'field_12': 'hidden field', 'field_13': 'hidden field', 'field_14': 'hidden field', 'field_15': 'hidden field', 'field_16': 'hidden field', 'field_17': 'hidden field', 'field_18': 'hidden field', 'field_19': 'hidden field', 'field_20': 'hidden field', 'field_21': 'no label', 'field_22': 'no label', 'field_23': 'no label', });
 lyr_NATURALATTRACTION_13.on('precompose', function(evt) {
     evt.context.globalCompositeOperation = 'normal';
 });
